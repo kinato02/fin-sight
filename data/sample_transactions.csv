@@ -1,0 +1,53 @@
+date,description,amount,type,category,payment_method,merchant
+2026-06-01,Monthly Salary,65000,income,Income,Bank Transfer,Employer Inc
+2026-06-02,Rent Payment,18000,expense,Rent,Bank Transfer,Landlord
+2026-06-02,Netflix Subscription,499,expense,Entertainment,Credit Card,Netflix
+2026-06-03,Swiggy Order,450,expense,Food,UPI,Swiggy
+2026-06-04,Uber Ride,220,expense,Transportation,UPI,Uber
+2026-06-05,Electricity Bill,1800,expense,Bills,Bank Transfer,State Electricity Board
+2026-06-06,Grocery Shopping,3200,expense,Food,Debit Card,BigBasket
+2026-06-07,Amazon Purchase,2100,expense,Shopping,Credit Card,Amazon
+2026-06-08,Movie Tickets,600,expense,Entertainment,UPI,PVR
+2026-06-10,Spotify Subscription,119,expense,Entertainment,Credit Card,Spotify
+2026-06-12,Petrol,1500,expense,Transportation,UPI,Fuel Station
+2026-06-14,Zomato Order,600,expense,Food,UPI,Zomato
+2026-06-15,Mobile Recharge,399,expense,Bills,UPI,Airtel
+2026-06-18,Pharmacy,450,expense,Healthcare,UPI,Apollo Pharmacy
+2026-06-20,Unusual Food Purchase,4500,expense,Food,Credit Card,Fancy Restaurant
+2026-06-22,Udemy Course,799,expense,Education,Credit Card,Udemy
+2026-06-25,Flipkart Order,1600,expense,Shopping,Credit Card,Flipkart
+2026-06-28,Water Bill,400,expense,Bills,Bank Transfer,Municipal Corp
+2026-07-01,Monthly Salary,65000,income,Income,Bank Transfer,Employer Inc
+2026-07-02,Rent Payment,18000,expense,Rent,Bank Transfer,Landlord
+2026-07-02,Netflix Subscription,499,expense,Entertainment,Credit Card,Netflix
+2026-07-03,Swiggy Order,520,expense,Food,UPI,Swiggy
+2026-07-04,Uber Ride,260,expense,Transportation,UPI,Uber
+2026-07-05,Electricity Bill,2100,expense,Bills,Bank Transfer,State Electricity Board
+2026-07-06,Grocery Shopping,3600,expense,Food,Debit Card,BigBasket
+2026-07-07,Amazon Purchase,4200,expense,Shopping,Credit Card,Amazon
+2026-07-08,Movie Tickets,700,expense,Entertainment,UPI,PVR
+2026-07-10,Spotify Subscription,119,expense,Entertainment,Credit Card,Spotify
+2026-07-12,Petrol,1700,expense,Transportation,UPI,Fuel Station
+2026-07-14,Zomato Order,750,expense,Food,UPI,Zomato
+2026-07-15,Mobile Recharge,399,expense,Bills,UPI,Airtel
+2026-07-18,Pharmacy,300,expense,Healthcare,UPI,Apollo Pharmacy
+2026-07-22,Coursera Course,999,expense,Education,Credit Card,Coursera
+2026-07-25,Myntra Order,2300,expense,Shopping,Credit Card,Myntra
+2026-07-28,Water Bill,420,expense,Bills,Bank Transfer,Municipal Corp
+2026-08-01,Monthly Salary,65000,income,Income,Bank Transfer,Employer Inc
+2026-08-02,Rent Payment,18000,expense,Rent,Bank Transfer,Landlord
+2026-08-02,Netflix Subscription,499,expense,Entertainment,Credit Card,Netflix
+2026-08-03,Swiggy Order,480,expense,Food,UPI,Swiggy
+2026-08-04,Uber Ride,240,expense,Transportation,UPI,Uber
+2026-08-05,Electricity Bill,1950,expense,Bills,Bank Transfer,State Electricity Board
+2026-08-06,Grocery Shopping,3400,expense,Food,Debit Card,BigBasket
+2026-08-07,Amazon Purchase,1800,expense,Shopping,Credit Card,Amazon
+2026-08-08,Movie Tickets,650,expense,Entertainment,UPI,PVR
+2026-08-10,Spotify Subscription,119,expense,Entertainment,Credit Card,Spotify
+2026-08-12,Petrol,1600,expense,Transportation,UPI,Fuel Station
+2026-08-14,Zomato Order,700,expense,Food,UPI,Zomato
+2026-08-15,Mobile Recharge,399,expense,Bills,UPI,Airtel
+2026-08-18,Pharmacy,350,expense,Healthcare,UPI,Apollo Pharmacy
+2026-08-20,Flight Booking,8500,expense,Travel,Credit Card,MakeMyTrip
+2026-08-25,Ajio Order,1900,expense,Shopping,Credit Card,Ajio
+2026-08-28,Water Bill,410,expense,Bills,Bank Transfer,Municipal Corp
