@@ -46,7 +46,7 @@ back to rule-based, templated insights).
 Clone this repo, or download it as a ZIP from GitHub (**Code → Download ZIP**) and extract it.
 
 ```bash
-git clone https://github.com/<your-username>/fin-sight.git
+git clone https://github.com/kinato02/fin-sight.git
 cd fin-sight
 ```
 
